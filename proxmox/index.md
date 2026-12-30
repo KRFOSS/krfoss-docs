@@ -6,6 +6,11 @@ weight:
 author: ["xenix4845",]
 ---
 
+# ⚠️ 유의사항
+현재 대부분의 문서는 유지보수가 중단되어, 최신 내용과 다를 수 있어요.
+
+---
+
 Proxmox에 관련한 정보들을 모았어요. `문서 목록`을 눌러 읽고 싶은 문서를 읽어보세요.
 
 [> Proxmox 설치하기](https://docs.krfoss.org/proxmox/proxmox-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0/)
@@ -28,10 +33,4 @@ Proxmox에 관련한 정보들을 모았어요. `문서 목록`을 눌러 읽고
 
 [> Proxmox에서 GPU 패스스루하기](https://docs.krfoss.org/proxmox/proxmox%EC%97%90%EC%84%9C-gpu-%ED%8C%A8%EC%8A%A4%EC%8A%A4%EB%A3%A8%ED%95%98%EA%B8%B0/)
 
-[> Proxmox에서 헤놀로지 설치하기 (M-SHELL)](https://docs.krfoss.org/proxmox/proxmox%EC%97%90%EC%84%9C-%ED%97%A4%EB%86%80%EB%A1%9C%EC%A7%80-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0/)
-
 [> Proxmox 버전 업데이트하기 (8 → 9)](https://docs.krfoss.org/proxmox/proxmox-%EB%B2%84%EC%A0%84-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C%ED%95%98%EA%B8%B0/)
-
----
-
-[> Proxmox에서 NanoKVM에 ISO 업로드하기](https://docs.krfoss.org/proxmox/proxmox%EC%97%90%EC%84%9C-nanokvm%EC%97%90-iso-%EC%97%85%EB%A1%9C%EB%93%9C/)
